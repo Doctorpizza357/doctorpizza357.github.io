@@ -51,14 +51,14 @@ function ContactSection() {
         </div>
 
         {/* Resume PDF link */}
-        <a
+        {/* <a
           href="/assets/pdf/Tomas Bentolila Resume.pdf"
           className={styles.resumeLink}
           target="_blank"
           rel="noopener noreferrer"
         >
           View Resume (PDF)
-        </a>
+        </a> */}
       </div>
     </SectionWrapper>
   );
